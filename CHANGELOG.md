@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.8.3] — 2026-08-06
+
 ### Removed
 
 - **`App\Traits\HandlesTranslations` and `App\Models\TranslationModel`** — removed unused content-translation stack (never composed by any service; `dcardenasl/ci4-api-core` v1.2.0 now publishes the canonical `HasLocalizedTranslations`/`HasPublicSlugs` runtime that `ci4-domain-starter` and downstream domain apps adopt instead) (LOC-005).

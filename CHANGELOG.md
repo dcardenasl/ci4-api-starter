@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+
+- **`App\Traits\HandlesTranslations` and `App\Models\TranslationModel`** — removed unused content-translation stack (never composed by any service; `dcardenasl/ci4-api-core` v1.2.0 now publishes the canonical `HasLocalizedTranslations`/`HasPublicSlugs` runtime that `ci4-domain-starter` and downstream domain apps adopt instead) (LOC-005).
+
+### Changed
+
+- **`dcardenasl/ci4-api-core`** `^1.0` → `^1.2`, **`dcardenasl/ci4-api-scaffolding`** `^1.0` → `^1.2` — picks up core's content-localization runtime and scaffolding's `make:crud --translatable` / `--sluggable=<field>` support (LOC-007/LOC-008). No behavior change for this hub itself; the floor raise keeps it aligned with the domain apps that do adopt the new runtime.
+
 ## [2.8.2] — 2026-07-24
 
 ### Security

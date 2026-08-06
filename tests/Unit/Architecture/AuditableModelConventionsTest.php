@@ -33,7 +33,6 @@ class AuditableModelConventionsTest extends CIUnitTestCase
         'RequestLogModel',
         'RolePermissionModel',
         'TokenBlacklistModel',
-        'TranslationModel',
         'UserRoleModel',
     ];
 

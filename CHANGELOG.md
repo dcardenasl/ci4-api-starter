@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.8.3] — 2026-08-06
+
+### Security
+
+- **`guzzlehttp/guzzle`** bumped 7.15.1 → 7.15.2 (transitive) — resolves CVE-2026-69246 (noncanonical host bypasses host-based checks, high) and CVE-2026-69245 (noncanonical cookie domain keeps subdomain scope, medium). No code changes required; the existing constraint already permitted the patched version.
+
+### Removed
+
+- **`App\Traits\HandlesTranslations` and `App\Models\TranslationModel`** — removed unused content-translation stack (never composed by any service; `dcardenasl/ci4-api-core` v1.2.0 now publishes the canonical `HasLocalizedTranslations`/`HasPublicSlugs` runtime that `ci4-domain-starter` and downstream domain apps adopt instead) (LOC-005).
+
+### Changed
+
+- **`dcardenasl/ci4-api-core`** `^1.0` → `^1.2`, **`dcardenasl/ci4-api-scaffolding`** `^1.0` → `^1.2` — picks up core's content-localization runtime and scaffolding's `make:crud --translatable` / `--sluggable=<field>` support (LOC-007/LOC-008). No behavior change for this hub itself; the floor raise keeps it aligned with the domain apps that do adopt the new runtime.
+
 ## [2.8.2] — 2026-07-24
 
 ### Security

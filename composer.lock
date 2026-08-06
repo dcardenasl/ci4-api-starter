@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "10bd01b59974249c9a21add93c229519",
+    "content-hash": "f226f1a8197d190a302bb24c889b3ecf",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -236,16 +236,16 @@
         },
         {
             "name": "dcardenasl/ci4-api-core",
-            "version": "v1.1.0",
+            "version": "v1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/dcardenasl/ci4-api-core.git",
-                "reference": "2be461a58ab811993f6ea1798629bef967b4ce58"
+                "reference": "26585d937e563e53b4688a0174299dfc6f02c0e4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dcardenasl/ci4-api-core/zipball/2be461a58ab811993f6ea1798629bef967b4ce58",
-                "reference": "2be461a58ab811993f6ea1798629bef967b4ce58",
+                "url": "https://api.github.com/repos/dcardenasl/ci4-api-core/zipball/26585d937e563e53b4688a0174299dfc6f02c0e4",
+                "reference": "26585d937e563e53b4688a0174299dfc6f02c0e4",
                 "shasum": ""
             },
             "require": {
@@ -270,7 +270,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "0.9.x-dev"
+                    "dev-main": "1.2.x-dev"
                 },
                 "codeigniter4": {
                     "commands": [
@@ -321,7 +321,7 @@
                 "issues": "https://github.com/dcardenasl/ci4-api-core/issues",
                 "source": "https://github.com/dcardenasl/ci4-api-core"
             },
-            "time": "2026-07-23T22:57:33+00:00"
+            "time": "2026-08-06T00:18:18+00:00"
         },
         {
             "name": "doctrine/lexer",
@@ -710,16 +710,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.15.1",
+            "version": "7.15.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "61443dfb33c62f308ee8add20f45b4d6e4bf8d2f"
+                "reference": "744101956d78b7c1384d0cbf379db13e859167bf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/61443dfb33c62f308ee8add20f45b4d6e4bf8d2f",
-                "reference": "61443dfb33c62f308ee8add20f45b4d6e4bf8d2f",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/744101956d78b7c1384d0cbf379db13e859167bf",
+                "reference": "744101956d78b7c1384d0cbf379db13e859167bf",
                 "shasum": ""
             },
             "require": {
@@ -818,7 +818,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.15.1"
+                "source": "https://github.com/guzzle/guzzle/tree/7.15.2"
             },
             "funding": [
                 {
@@ -834,7 +834,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-07-18T11:23:11+00:00"
+            "time": "2026-07-26T23:23:20+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -4179,16 +4179,16 @@
         },
         {
             "name": "dcardenasl/ci4-api-scaffolding",
-            "version": "v1.1.1",
+            "version": "v1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/dcardenasl/ci4-api-scaffolding.git",
-                "reference": "88c4694f003d0cfa41d4227853b6b4eb030719a6"
+                "reference": "ace71df1b3a27cff15adc5b4af608a296bbf2083"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dcardenasl/ci4-api-scaffolding/zipball/88c4694f003d0cfa41d4227853b6b4eb030719a6",
-                "reference": "88c4694f003d0cfa41d4227853b6b4eb030719a6",
+                "url": "https://api.github.com/repos/dcardenasl/ci4-api-scaffolding/zipball/ace71df1b3a27cff15adc5b4af608a296bbf2083",
+                "reference": "ace71df1b3a27cff15adc5b4af608a296bbf2083",
                 "shasum": ""
             },
             "require": {
@@ -4214,7 +4214,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "0.7.x-dev"
+                    "dev-main": "1.2.x-dev"
                 },
                 "codeigniter4": {
                     "commands": [
@@ -4262,7 +4262,7 @@
                 "issues": "https://github.com/dcardenasl/ci4-api-scaffolding/issues",
                 "source": "https://github.com/dcardenasl/ci4-api-scaffolding"
             },
-            "time": "2026-07-23T23:53:35+00:00"
+            "time": "2026-08-06T03:12:09+00:00"
         },
         {
             "name": "ergebnis/agent-detector",

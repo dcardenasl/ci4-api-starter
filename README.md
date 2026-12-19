@@ -2,6 +2,12 @@
 
 An opinionated REST API starter template with an **Automated Scaffolding Engine**, strict DTO-first architecture, and comprehensive quality guardrails. Built for personal and small-team projects — not a framework, not a product, just a well-structured starting point.
 
+## Swagger UI demo
+
+![Swagger UI demo of CodeIgniter 4 API Starter](https://raw.githubusercontent.com/dcardenasl/ci4-api-starter/main/docs/ci4-api-starter-demo.gif)
+
+*Recorded from a local instance. The Swagger UI displays API specification version 2.2.2; the current release may differ. The examples shown are documentation, not a live request.*
+
 ## Architecture at a glance
 
 ```mermaid

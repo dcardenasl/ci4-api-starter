@@ -4,7 +4,7 @@ An opinionated REST API starter template with an **Automated Scaffolding Engine*
 
 ## Swagger UI demo
 
-![Swagger UI demo of CodeIgniter 4 API Starter](https://raw.githubusercontent.com/dcardenasl/ci4-api-starter/main/docs/ci4-api-starter-demo.gif)
+![Swagger UI demo of CodeIgniter 4 API Starter](https://raw.githubusercontent.com/dcardenasl/ci4-api-starter/main/docs/ci4-demo-gifski-960.gif)
 
 *Recorded from a local instance. The Swagger UI displays API specification version 2.2.2; the current release may differ. The examples shown are documentation, not a live request.*
 
